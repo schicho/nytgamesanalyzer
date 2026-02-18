@@ -125,7 +125,7 @@ def analyze_chat(filepath):
         )
 
         print(
-            f"{sender:>20}:\tConnections: {conn_count:>3} (wins {conn_wins:>3}, ratio: {win_rate:.2f}, avg {conn_avg:.2f}), \tWordle: {wordle_count} (avg {wordle_avg:.2f})"
+            f"{sender:>20}:\tConnections: {conn_count:>3} (wins {conn_wins:>3}, ratio: {win_rate:.2f}, avg {conn_avg:.2f}), \tWordle: {wordle_count:>3} (avg {wordle_avg:.2f})"
         )
 
 
